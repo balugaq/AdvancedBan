@@ -3,7 +3,7 @@ author: balugaq
 description: This is a Slimefun addon.
 main: com.balugaq.advancedban.implementation.AdvancedBan
 website: https://github.com/balugaq/AdvancedBan
-version: ${project.version}
+version: ${version}
 api-version: 1.17
 depend:
   - Slimefun
